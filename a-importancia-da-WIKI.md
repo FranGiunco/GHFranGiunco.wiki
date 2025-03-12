@@ -1,5 +1,3 @@
-Claro! Aqui está um texto explicando as vantagens de se ter uma wiki em um projeto, usando Markdown:
-
 ---
 
 # Vantagens de Ter uma Wiki no Projeto
@@ -30,5 +28,4 @@ Ter uma wiki incentiva a criação e manutenção de uma documentação detalhad
 Adicionar uma wiki ao seu projeto é uma excelente maneira de melhorar a organização, colaboração e eficiência da equipe. Não subestime o poder de uma boa documentação!
 
 ---
-
-Espero que tenha gostado do texto! Se precisar de mais alguma coisa, é só falar. 😊
+🚀
